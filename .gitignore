@@ -1,0 +1,44 @@
+# Binaries
+imgen
+/mcp-server
+image-generator
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output directory
+output/
+images/
+
+# Configuration file with API key
+config.yaml
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Test files
+*.test
+
+# Coverage files
+*.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Claude local settings
+.claude/settings.local.json

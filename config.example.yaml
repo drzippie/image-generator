@@ -1,0 +1,5 @@
+wavespeed:
+  api_key: "your_api_key_here"
+  model: "wavespeed-ai/z-image/turbo"
+  # Alternative model: "wavespeed-ai/z-image/base" (higher quality, more expensive)
+  base_url: "https://api.wavespeed.ai/api/v3"
